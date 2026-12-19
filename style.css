@@ -769,3 +769,98 @@ body.dark .bento-large, body.dark .bento-wide { background: #192f49; }
   .prayer-grid { grid-template-columns: repeat(2,1fr); }
   .page-heading h1 { font-size: 27px; }
 }
+
+/* =====================================
+   PERBAIKAN MODE GELAP JAGA
+   BAGIAN JAWABAN DAN PEMBAHASAN
+===================================== */
+
+body.dark .result-box {
+  background: #193653;
+  border: 1px solid #365878;
+  color: #f1f6ff;
+}
+
+body.dark .result-box.warning {
+  background: #462c42;
+  border: 1px solid #80516f;
+  color: #ffe9f3;
+}
+
+body.dark .result-box b,
+body.dark .result-box strong,
+body.dark .result-box p {
+  color: #f1f6ff;
+}
+
+body.dark .result-box.warning b,
+body.dark .result-box.warning strong,
+body.dark .result-box.warning p {
+  color: #ffe9f3;
+}
+
+/* Pembahasan simulasi */
+body.dark .scenario-card {
+  background: #193653;
+  color: #f1f6ff;
+}
+
+body.dark .scenario-card h3,
+body.dark .scenario-card small {
+  color: #e8f3ff;
+}
+
+body.dark .scenario-options button {
+  background: #203c59;
+  border: 1px solid #456482;
+  color: #f1f6ff;
+}
+
+body.dark .scenario-options button:hover {
+  background: #294e72;
+  border-color: #70bfff;
+}
+
+/* Materi dan penjelasan */
+body.dark .topic-panel {
+  background: #193653;
+  color: #f1f6ff;
+}
+
+body.dark .topic-panel h3,
+body.dark .topic-panel p,
+body.dark .topic-panel li {
+  color: #e8f3ff;
+}
+
+/* Pertanyaan dan pilihan jawaban */
+body.dark .question {
+  color: #f1f6ff;
+}
+
+body.dark .choices label {
+  background: #193653;
+  border-color: #365878;
+  color: #f1f6ff;
+}
+
+body.dark .choices label:hover {
+  background: #254766;
+}
+
+/* Judul dan keterangan panel */
+body.dark .panel-title h2,
+body.dark .panel-title p,
+body.dark .fine-print {
+  color: #e0ebf8;
+}
+
+/* Kotak pengingat dan refleksi */
+body.dark .notice {
+  background: #38283b;
+  border-color: #68415b;
+}
+
+body.dark .notice p {
+  color: #ffe5f0;
+}
