@@ -1,0 +1,59 @@
+
+{
+  "id": "./",
+  "name": "JAGA - Jaga Aib, Jaga Kehormatan",
+  "short_name": "JAGA",
+  "description": "Aplikasi edukasi literasi digital untuk menjaga kehormatan sesama berdasarkan nilai etika Islam.",
+  "lang": "id-ID",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f3f8fd",
+  "theme_color": "#1769d2",
+  "categories": [
+    "education",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Cek Sebelum Posting",
+      "short_name": "Cek Posting",
+      "url": "./?menu=cek",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    },
+    {
+      "name": "Ubah Komentar",
+      "short_name": "Ubah Komentar",
+      "url": "./?menu=komentar",
+      "icons": [
+        {
+          "src": "./icon.svg",
+          "sizes": "any",
+          "type": "image/svg+xml"
+        }
+      ]
+    }
+  ]
+}

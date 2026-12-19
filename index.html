@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1769d2">
+  <meta name="description" content="JAGA — Saring Sebelum Sharing, Jaga Kehormatan Sesama.">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="JAGA">
+
+  <title>JAGA — Jaga Aib, Jaga Kehormatan</title>
+
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" data-go="home">
+    <img src="./icon.svg" alt="Logo JAGA">
+    <span><b>JAGA</b><small>Jaga Aib, Jaga Kehormatan</small></span>
+  </a>
+  <nav class="desktop-nav">
+    <button class="nav-link active" data-page="home">Beranda</button>
+    <button class="nav-link" data-page="check">Mulai Cek</button>
+    <button class="nav-link" data-page="practice">Latihan Diri</button>
+    <button class="nav-link" data-page="learn">Ruang Belajar</button>
+    <button class="nav-link" data-page="prayer">Pengingat Salat</button>
+  </nav>
+  <div class="header-actions">
+    <button class="icon-btn" id="themeToggle" aria-label="Ganti tema"><i data-lucide="moon"></i></button>
+    <button class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Buka menu"><i data-lucide="menu"></i></button>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobileNav">
+  <button data-page="home">Beranda</button>
+  <button data-page="check">Mulai Cek</button>
+  <button data-page="practice">Latihan Diri</button>
+  <button data-page="learn">Ruang Belajar</button>
+  <button data-page="prayer">Pengingat Salat</button>
+</nav>
+
+<main class="container">
+
+<section class="page active" id="home">
+  <div class="hero">
+    <div class="hero-copy">
+      <span class="eyebrow"><i data-lucide="shield-check"></i> LITERASI DIGITAL BERETIKA</span>
+      <h1>Saring Sebelum Sharing, <em>Jaga Kehormatan Sesama.</em></h1>
+      <p>Gunakan media sosial dengan bijak. Jaga perkataan, periksa informasi, dan hormati privasi orang lain.</p>
+      <div class="actions">
+        <button class="btn primary" data-go="check">Mulai Sekarang <i data-lucide="arrow-right"></i></button>
+        <button class="btn secondary" data-go="learn">Pelajari Etika Digital</button>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img src="./icon.svg" alt="Logo perisai JAGA">
+      <div><b>JAGA</b><span>Bijak Bermedia, Mulia Beretika</span></div>
+    </div>
+  </div>
+
+  <div class="section-head">
+    <div><span class="eyebrow">PERKEMBANGANMU</span><h2>Perjalanan Kebaikan</h2><p>Setiap tindakan baik adalah langkah untuk menjaga sesama.</p></div>
+  </div>
+
+  <div class="stats-grid">
+    <article class="stat-card"><span class="stat-icon blue"><i data-lucide="star"></i></span><small>Total skor</small><strong id="totalScore">0</strong><span>Poin kebaikan</span></article>
+    <article class="stat-card"><span class="stat-icon pink"><i data-lucide="check-circle"></i></span><small>Aktivitas selesai</small><strong id="completedActions">0</strong><span>Aktivitas positif</span></article>
+    <article class="stat-card"><span class="stat-icon violet"><i data-lucide="award"></i></span><small>Lencana</small><strong id="badgeCount">0</strong><span>Penghargaan kebaikan</span></article>
+  </div>
+
+  <div class="section-head"><div><span class="eyebrow">JELAJAHI JAGA</span><h2>Apa yang Ingin Kamu Lakukan?</h2></div></div>
+
+  <div class="bento-grid">
+    <button class="bento bento-large" data-go="check">
+      <span class="tile-icon blue"><i data-lucide="shield-check"></i></span>
+      <small>MULAI CEK</small><h3>Periksa Sebelum Berbagi</h3>
+      <p>Pastikan konten dan komentar tidak merugikan orang lain.</p>
+      <b>Mulai periksa <i data-lucide="arrow-up-right"></i></b>
+    </button>
+    <button class="bento" data-go="practice">
+      <span class="tile-icon pink"><i data-lucide="brain"></i></span>
+      <small>LATIHAN DIRI</small><h3>Bangun Kebiasaan Baik</h3>
+      <p>Latih sikap bijak melalui simulasi dan tantangan.</p>
+      <b>Mulai latihan <i data-lucide="arrow-up-right"></i></b>
+    </button>
+    <button class="bento" data-go="learn">
+      <span class="tile-icon violet"><i data-lucide="book-open"></i></span>
+      <small>RUANG BELAJAR</small><h3>Pahami Etika Digital</h3>
+      <p>Pelajari tabayyun, ghibah, dan menjaga kehormatan.</p>
+      <b>Baca panduan <i data-lucide="arrow-up-right"></i></b>
+    </button>
+    <button class="bento bento-wide" data-go="prayer">
+      <span class="tile-icon blue"><i data-lucide="clock"></i></span>
+      <small>PENGINGAT SALAT</small><h3>Jaga Waktu Ibadah</h3>
+      <p>Atur jadwal salat dan pengingat harian secara manual.</p>
+      <b>Atur pengingat <i data-lucide="arrow-up-right"></i></b>
+    </button>
+  </div>
+
+  <aside class="quote">
+    <i data-lucide="heart"></i>
+    <div><h3>Jaga Lisan, Jaga Tulisan.</h3><p>Sebelum membagikan sesuatu, pikirkan dampaknya terhadap kehormatan dan perasaan orang lain.</p></div>
+  </aside>
+</section>
+
+<section class="page" id="check">
+  <div class="page-heading"><span class="eyebrow">MULAI CEK</span><h1>Periksa Sebelum Berbagi</h1><p>Luangkan waktu sejenak untuk memastikan kontenmu tidak merugikan orang lain.</p></div>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon blue"><i data-lucide="file-check"></i></span><div><h2>Cek Sebelum Posting</h2><p>Pemeriksaan sederhana terhadap kata atau isi yang berisiko.</p></div></div>
+    <label for="postText">Konten yang ingin diperiksa</label>
+    <textarea id="postText" placeholder="Tuliskan konten yang ingin kamu periksa..."></textarea>
+    <button class="btn primary" id="checkPostBtn"><i data-lucide="search-check"></i> Periksa Konten</button>
+    <div class="result" id="postResult" aria-live="polite"></div>
+    <p class="fine-print">Pemeriksaan ini menggunakan aturan kata sederhana, bukan penilaian AI dan tidak dapat memastikan seluruh konteks.</p>
+  </article>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon pink"><i data-lucide="message-circle-heart"></i></span><div><h2>Ubah Komentar Menjadi Lebih Baik</h2><p>Latih diri menyampaikan pendapat dengan lebih santun.</p></div></div>
+    <label for="commentText">Komentar awal</label>
+    <textarea id="commentText" placeholder="Tulis komentar yang ingin diperbaiki..."></textarea>
+    <button class="btn primary" id="rewriteBtn"><i data-lucide="wand-sparkles"></i> Perbaiki Komentar</button>
+    <div class="result" id="rewriteResult" aria-live="polite"></div>
+  </article>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon violet"><i data-lucide="search"></i></span><div><h2>Latihan Tabayyun</h2><p>Pilih tindakan yang paling tepat.</p></div></div>
+    <h3 class="question">Kamu menerima tangkapan layar berisi percakapan pribadi seseorang. Apa yang sebaiknya dilakukan?</h3>
+    <div class="choices">
+      <label><input type="radio" name="tabayyun" value="a"> Langsung membagikannya kepada teman.</label>
+      <label><input type="radio" name="tabayyun" value="b"> Tidak ikut menyebarkan dan memeriksa konteks secara bijak.</label>
+      <label><input type="radio" name="tabayyun" value="c"> Mengunggahnya agar menjadi pembicaraan.</label>
+    </div>
+    <button class="btn primary" id="tabayyunDone">Periksa Jawaban</button>
+    <div class="result" id="tabayyunResult" aria-live="polite"></div>
+  </article>
+</section>
+
+<section class="page" id="practice">
+  <div class="page-heading"><span class="eyebrow">LATIHAN DIRI</span><h1>Bangun Kebiasaan Digital yang Baik</h1><p>Belajar mengambil keputusan yang tepat dalam berbagai situasi.</p></div>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon blue"><i data-lucide="messages-square"></i></span><div><h2>Simulasi Kejadian di Media Sosial</h2><p>Pilih tindakan terbaik dalam situasi berikut.</p></div></div>
+    <div id="scenarioContainer"></div>
+    <div class="result" id="scenarioResult" aria-live="polite"></div>
+    <button class="btn secondary" id="nextScenario">Situasi Berikutnya <i data-lucide="arrow-right"></i></button>
+  </article>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon pink"><i data-lucide="calendar-check"></i></span><div><h2>Tantangan 7 Hari Menjaga Aib</h2><p>Tandai kebiasaan baik yang sudah kamu lakukan.</p></div></div>
+    <div class="progress-info"><span>Progres tantangan</span><b id="challengeProgressText">0/7 hari</b></div>
+    <div class="progress-track"><div id="challengeProgressBar" class="progress-fill"></div></div>
+    <div id="challengeList" class="challenge-list"></div>
+  </article>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon violet"><i data-lucide="award"></i></span><div><h2>Skor dan Lencana Kebaikan</h2><p>Apresiasi untuk aktivitas positif yang diselesaikan.</p></div></div>
+    <div class="score-box"><small>Total skor</small><strong id="practiceScore">0</strong><span>poin kebaikan</span></div>
+    <div id="badgeList" class="badge-list"></div>
+    <button class="btn secondary" id="resetProgress"><i data-lucide="refresh-ccw"></i> Atur Ulang Progres</button>
+  </article>
+</section>
+
+<section class="page" id="learn">
+  <div class="page-heading"><span class="eyebrow">RUANG BELAJAR</span><h1>Belajar Menjaga Kehormatan Sesama</h1><p>Pahami nilai Islam dalam menggunakan media sosial.</p></div>
+
+  <div class="learning-grid">
+    <button class="learning-card" data-topic="etika"><span class="tile-icon blue"><i data-lucide="smartphone"></i></span><h3>Etika Digital</h3><p>Berperilaku baik dan bertanggung jawab di dunia digital.</p><b>Pelajari materi <i data-lucide="arrow-right"></i></b></button>
+    <button class="learning-card" data-topic="ghibah"><span class="tile-icon pink"><i data-lucide="shield-alert"></i></span><h3>Menjaga Aib</h3><p>Memahami larangan ghibah dan pentingnya menjaga kehormatan.</p><b>Pelajari materi <i data-lucide="arrow-right"></i></b></button>
+    <button class="learning-card" data-topic="korban"><span class="tile-icon violet"><i data-lucide="heart-handshake"></i></span><h3>Mendukung Korban</h3><p>Bersikap bijak ketika seseorang menjadi sasaran penyebaran aib.</p><b>Pelajari materi <i data-lucide="arrow-right"></i></b></button>
+    <button class="learning-card" data-topic="tabayyun"><span class="tile-icon blue"><i data-lucide="book-check"></i></span><h3>Nilai Tabayyun</h3><p>Memeriksa informasi sebelum mempercayai dan menyebarkannya.</p><b>Pelajari materi <i data-lucide="arrow-right"></i></b></button>
+  </div>
+
+  <article class="panel topic-panel" id="topicPanel"><p>Pilih salah satu materi di atas untuk mulai belajar.</p></article>
+
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon pink"><i data-lucide="notebook-pen"></i></span><div><h2>Refleksi Diri</h2><p>Tuliskan komitmenmu dalam menjaga kehormatan orang lain.</p></div></div>
+    <label for="reflectionText">Apa yang akan kamu perbaiki dalam bermedia sosial?</label>
+    <textarea id="reflectionText" placeholder="Tuliskan refleksi dan komitmenmu..."></textarea>
+    <button class="btn primary" id="saveReflection"><i data-lucide="save"></i> Simpan Refleksi</button>
+    <div class="result" id="reflectionResult"></div>
+  </article>
+</section>
+
+<section class="page" id="prayer">
+  <div class="page-heading"><span class="eyebrow">PENGINGAT SALAT</span><h1>Jaga Waktu, Jaga Ibadah</h1><p>Atur jadwal salat sesuai waktu resmi di daerahmu.</p></div>
+  <article class="panel">
+    <div class="panel-title"><span class="tile-icon blue"><i data-lucide="clock"></i></span><div><h2>Jadwal Salat Harian</h2><p>Masukkan jadwal berdasarkan sumber resmi setempat.</p></div></div>
+    <div class="next-prayer"><small>Salat berikutnya</small><b id="nextPrayerName">Belum diatur</b><strong id="nextPrayerTime">--:--</strong><span id="nextPrayerCountdown">Masukkan jadwal salat terlebih dahulu.</span></div>
+    <div class="prayer-grid">
+      <label>Subuh<input type="time" id="prayerFajr"></label>
+      <label>Zuhur<input type="time" id="prayerDhuhr"></label>
+      <label>Asar<input type="time" id="prayerAsr"></label>
+      <label>Magrib<input type="time" id="prayerMaghrib"></label>
+      <label>Isya<input type="time" id="prayerIsha"></label>
+    </div>
+    <div class="actions">
+      <button class="btn primary" id="savePrayerTimes"><i data-lucide="save"></i> Simpan Jadwal</button>
+      <button class="btn secondary" id="enablePrayerNotification"><i data-lucide="bell"></i> Aktifkan Notifikasi</button>
+    </div>
+    <div class="result" id="prayerResult"></div>
+  </article>
+  <aside class="notice"><b>Informasi penting</b><p>Jadwal diisi manual sesuai jadwal resmi daerah masing-masing. Pengingat browser memerlukan izin dan halaman JAGA harus tetap terbuka agar pemeriksaan pengingat berjalan.</p></aside>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-brand"><img src="./icon.svg" alt=""><span><b>JAGA 3.0</b><small>Jaga Aib, Jaga Kehormatan</small></span></div>
+  <p>Saring Sebelum Sharing, Jaga Kehormatan Sesama.</p>
+  <small>© 2026 JAGA 3.0 · Aplikasi edukasi literasi digital dan etika Islam.</small>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="./script.js"></script>
+</body>
+</html>
